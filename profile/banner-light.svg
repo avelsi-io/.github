@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" fill="none">
+  <defs>
+    <pattern id="grid-light" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#0f120e" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade-light" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f6f5f0" stop-opacity="0.94"/>
+      <stop offset="55%" stop-color="#f6f5f0" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#f6f5f0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="accent-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f120e" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0f120e" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="1199" height="239" rx="12" fill="#f6f5f0" stroke="#d5d4cd"/>
+  <rect x="1" y="1" width="1198" height="238" rx="11.5" fill="url(#grid-light)"/>
+  <rect x="1" y="1" width="1198" height="238" rx="11.5" fill="url(#fade-light)"/>
+
+  <!-- Subtle architectural geometric motif (right) -->
+  <g transform="translate(860, 20)" opacity="0.9">
+    <polygon points="150,14 272,84 272,186 150,186" fill="url(#accent-light)" stroke="#0f120e" stroke-opacity="0.14" stroke-width="1"/>
+    <polygon points="28,116 150,46 272,116 150,186" fill="none" stroke="#0f120e" stroke-opacity="0.2" stroke-width="1.25"/>
+    <polygon points="74,116 150,72 226,116 150,160" fill="none" stroke="#0f120e" stroke-opacity="0.35" stroke-width="1.25"/>
+    <line x1="150" y1="14" x2="150" y2="186" stroke="#0f120e" stroke-opacity="0.14" stroke-width="1"/>
+    <circle cx="150" cy="46" r="3.5" fill="#0f120e" fill-opacity="0.75"/>
+    <circle cx="272" cy="116" r="3.5" fill="#0f120e" fill-opacity="0.55"/>
+    <circle cx="28" cy="116" r="3.5" fill="#0f120e" fill-opacity="0.55"/>
+    <circle cx="150" cy="186" r="3.5" fill="#0f120e" fill-opacity="0.75"/>
+    <circle cx="150" cy="116" r="5" fill="#0f120e"/>
+  </g>
+
+  <!-- Wordmark + copy (left) -->
+  <text x="64" y="106" fill="#0f120e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="6">AVELSI</text>
+  <rect x="64" y="124" width="56" height="3" rx="1.5" fill="#0f120e" fill-opacity="0.85"/>
+  <text x="64" y="160" fill="#2c302a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="400" letter-spacing="0.2">
+    Infrastructure for digital communities.
+  </text>
+  <text x="64" y="194" fill="#636860" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="500" letter-spacing="1.6">
+    INDEPENDENCE  ·  COLLABORATION  ·  NEUTRALITY  ·  RESILIENCE
+  </text>
+</svg>
