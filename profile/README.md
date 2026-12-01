@@ -5,7 +5,3 @@
 </picture>
 
 [avelsi.io](https://avelsi.io) · [Psibase Developers (Telegram)](https://t.me/psibase_developers)
-
-### Spotlight
-
-- [**psibase**](https://github.com/avelsi-io/psibase) — Serverless full-stack web3 app protocol and platform.
