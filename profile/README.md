@@ -8,4 +8,4 @@
 
 ### Spotlight
 
-- [**psibase**](https://github.com/avelsi-io/psibase) — Next-generation WebAssembly-native blockchain and web application platform designed for security-first UX and developer experience.
+- [**psibase**](https://github.com/avelsi-io/psibase) — Serverless full-stack web3 app protocol and platform.
